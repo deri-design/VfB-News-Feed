@@ -87,7 +87,6 @@ if (!items.length) {
 
 const output = {
   status: "ok",
-  updatedAt: new Date().toISOString(),
   items,
 };
 
