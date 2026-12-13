@@ -2,7 +2,7 @@ name: Update VfB News JSON
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "3-58/5 * * * *"
   workflow_dispatch:
 
 permissions:
